@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>일본 쇼핑 추천템 모음 | 오늘도 수정중</title>
+<meta name="description" content="일본 여행·드럭스토어 추천템을 번호로 찾아보세요. 쇼츠와 블로그에 나온 제품을 쿠팡에서 바로 확인할 수 있습니다.">
+<meta name="robots" content="index,follow">
+<meta name="theme-color" content="#2b6ef6">
+<meta property="og:type" content="website">
+<meta property="og:title" content="일본 쇼핑 추천템 모음 | 오늘도 수정중">
+<meta property="og:description" content="쇼츠/블로그에 나온 제품 번호로 바로 찾아보세요.">
+<meta property="og:url" content="https://sujeong8229-cmd.github.io/pick/">
+<link rel="canonical" href="https://sujeong8229-cmd.github.io/pick/">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>%E2%9C%88%EF%B8%8F</text></svg>">
+<style>
+:root{
+  --bg:#f4f6fb; --card:#ffffff; --ink:#14161b; --ink-2:#3d4350; --muted:#79808f;
+  --line:#e7eaf2; --accent:#2b6ef6; --accent-2:#5b8dff; --soft:#eef3ff;
+  --radius:18px; --shadow:0 6px 20px rgba(20,26,45,.06), 0 1px 2px rgba(20,26,45,.04);
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0; background:var(--bg); color:var(--ink);
+  font-family:"Pretendard",-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",system-ui,sans-serif;
+  line-height:1.55; -webkit-font-smoothing:antialiased;
+}
+.wrap{max-width:600px; margin:0 auto; padding:0 16px 40px}
+a{color:inherit; text-decoration:none}
+
+/* ── hero ── */
+.hero{
+  position:relative; margin:0 -16px 18px; padding:34px 22px 26px;
+  background:
+    radial-gradient(120% 130% at 12% -20%, #dfe9ff 0%, rgba(223,233,255,0) 58%),
+    radial-gradient(120% 130% at 88% -10%, #e8e0ff 0%, rgba(232,224,255,0) 55%),
+    linear-gradient(180deg,#ffffff 0%,#ffffff 62%,rgba(255,255,255,0) 100%);
+  text-align:center;
+}
+.avatar{
+  width:76px; height:76px; margin:0 auto 12px; border-radius:26px;
+  display:flex; align-items:center; justify-content:center; font-size:36px;
+  background:linear-gradient(150deg,#eaf1ff,#f6ecff);
+  border:1px solid #fff; box-shadow:0 8px 22px rgba(43,110,246,.16), inset 0 0 0 1px rgba(43,110,246,.06);
+}
+.hero h1{margin:0; font-size:23px; font-weight:800; letter-spacing:-.5px}
+.tagline{margin:8px 0 0; font-size:13.5px; color:var(--ink-2); font-weight:600; letter-spacing:-.2px}
+.tagline span{display:block; margin-top:2px; color:var(--muted); font-weight:500; font-size:12.5px}
+.links{display:flex; gap:8px; justify-content:center; margin-top:16px; flex-wrap:wrap}
+.pill{
+  display:inline-flex; align-items:center; gap:6px; padding:9px 15px; border-radius:999px;
+  font-size:13px; font-weight:700; color:#fff;
+  background:linear-gradient(135deg,var(--accent),var(--accent-2));
+  box-shadow:0 6px 16px rgba(43,110,246,.24);
+}
+.pill.ghost{background:#fff; color:var(--ink-2); box-shadow:var(--shadow); border:1px solid var(--line)}
+
+/* ── disclosure ── */
+.notice{
+  margin:0 0 16px; padding:11px 13px; border-radius:12px;
+  background:#fff; border:1px solid var(--line); color:var(--muted);
+  font-size:11.5px; line-height:1.6; text-align:center;
+}
+
+/* ── tools ── */
+.tools{position:sticky; top:0; z-index:20; padding:8px 0 10px; background:linear-gradient(180deg,var(--bg) 72%,rgba(244,246,251,0))}
+.search{
+  display:flex; align-items:center; gap:8px; padding:0 14px; height:46px;
+  background:#fff; border:1px solid var(--line); border-radius:14px; box-shadow:var(--shadow);
+}
+.search svg{flex:0 0 auto; color:#9aa2b1}
+.search input{
+  flex:1; min-width:0; border:0; outline:0; background:transparent;
+  font:inherit; font-size:14.5px; color:var(--ink); padding:0;
+}
+.search input::placeholder{color:#a7aebc}
+.search button{
+  border:0; background:#eef1f7; color:#8b93a3; width:22px; height:22px; border-radius:50%;
+  font-size:11px; line-height:1; cursor:pointer; flex:0 0 auto;
+}
+.chips{display:flex; gap:7px; margin-top:10px; overflow-x:auto; padding-bottom:2px; scrollbar-width:none}
+.chips::-webkit-scrollbar{display:none}
+.chip{
+  flex:0 0 auto; display:inline-flex; align-items:center; gap:5px; cursor:pointer;
+  padding:8px 13px; border-radius:999px; border:1px solid var(--line); background:#fff;
+  font:inherit; font-size:12.5px; font-weight:700; color:var(--ink-2); white-space:nowrap;
+  transition:background .15s,color .15s,border-color .15s;
+}
+.chip .n{font-size:11px; font-weight:700; color:#a7aebc}
+.chip[aria-pressed="true"]{background:var(--ink); border-color:var(--ink); color:#fff}
+.chip[aria-pressed="true"] .n{color:rgba(255,255,255,.72)}
+
+/* ── list ── */
+.list{list-style:none; margin:6px 0 0; padding:0; display:grid; gap:12px}
+.card{
+  position:relative; background:var(--card); border:1px solid var(--line); border-radius:var(--radius);
+  padding:15px 15px 14px; box-shadow:var(--shadow);
+  transition:transform .12s ease, box-shadow .12s ease;
+}
+.card:active{transform:scale(.995)}
+.row{display:flex; gap:12px; align-items:flex-start}
+.num{
+  flex:0 0 auto; width:40px; height:40px; border-radius:13px;
+  display:flex; align-items:center; justify-content:center;
+  font-size:16px; font-weight:800; letter-spacing:-.5px; color:var(--accent);
+  background:var(--soft); font-variant-numeric:tabular-nums;
+}
+.body{flex:1; min-width:0}
+.name{margin:1px 0 0; font-size:15px; font-weight:800; letter-spacing:-.35px; line-height:1.4}
+.desc{margin:5px 0 0; font-size:12.8px; color:var(--ink-2); line-height:1.62}
+.price{margin:8px 0 0; display:flex; align-items:baseline; gap:6px; flex-wrap:wrap}
+.price b{font-size:14.5px; font-weight:800; letter-spacing:-.3px}
+.price s{font-size:11.5px; color:#adb4c1}
+.chk{margin-left:auto; font-size:10.5px; color:#b3b9c6; letter-spacing:-.1px}
+.tags{display:flex; gap:5px; flex-wrap:wrap; margin-top:11px}
+.tags span{
+  font-size:10.5px; font-weight:700; color:#5b6478;
+  background:#f2f4f9; border-radius:6px; padding:3px 7px;
+}
+.srcs{margin:9px 0 0; font-size:11px; color:#9aa2b1; display:flex; gap:6px; flex-wrap:wrap; align-items:center}
+.srcs a{color:#7d8698; text-decoration:underline; text-underline-offset:2px}
+.go{
+  margin-top:12px; display:flex; align-items:center; justify-content:center; gap:6px;
+  height:44px; border-radius:13px; font-size:14px; font-weight:800; letter-spacing:-.3px; color:#fff;
+  background:linear-gradient(135deg,var(--accent),var(--accent-2));
+  box-shadow:0 8px 18px rgba(43,110,246,.22);
+}
+.go svg{opacity:.9}
+.empty{
+  margin:26px 0 6px; padding:34px 18px; text-align:center; background:#fff;
+  border:1px dashed #d5dbe8; border-radius:var(--radius); color:var(--muted); font-size:13px; line-height:1.7;
+}
+.empty b{display:block; color:var(--ink-2); font-size:14px; margin-bottom:4px}
+.tip{margin:18px 2px 0; font-size:11.5px; color:#9aa2b1; text-align:center; line-height:1.7}
+
+/* ── footer ── */
+footer{margin-top:26px; padding-top:20px; border-top:1px solid var(--line); text-align:center}
+.foot-links{display:flex; gap:8px; justify-content:center; flex-wrap:wrap; margin-bottom:14px}
+.foot-links a{
+  font-size:12.5px; font-weight:700; color:var(--ink-2); background:#fff;
+  border:1px solid var(--line); border-radius:999px; padding:8px 14px; box-shadow:var(--shadow);
+}
+.disc{margin:0 0 10px; font-size:11px; color:#a7aebc; line-height:1.7}
+.copy{margin:0; font-size:11px; color:#b3b9c6}
+@media (max-width:360px){
+  .hero{padding:28px 16px 22px}
+  .hero h1{font-size:21px}
+  .num{width:36px;height:36px;font-size:15px;border-radius:12px}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="hero">
+    <div class="avatar" aria-hidden="true">✈️</div>
+    <h1>오늘도 수정중</h1>
+    <p class="tagline">일본 여행·드럭스토어 추천템 모음<span>쇼츠/블로그에 나온 제품 번호로 바로 찾아보세요</span></p>
+    <div class="links">
+      <a class="pill" href="https://today-sujeong.tistory.com" target="_blank" rel="noopener">블로그 바로가기</a>
+      <a class="pill ghost" href="https://www.youtube.com/shorts" target="_blank" rel="noopener">쇼츠 보러가기</a>
+    </div>
+  </header>
+
+  <p class="notice">이 페이지의 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</p>
+
+  <div class="tools">
+    <label class="search">
+      <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-3.6-3.6"></path></svg>
+      <input id="q" type="search" inputmode="search" autocomplete="off" placeholder="번호나 상품명으로 찾기 (예: 3, 어댑터)" aria-label="상품 검색">
+      <button id="clear" type="button" aria-label="검색어 지우기" hidden>✕</button>
+    </label>
+    <nav class="chips" id="chips" aria-label="카테고리">
+      <button class="chip" type="button" data-cat="전체" aria-pressed="true">전체 <span class="n">3</span></button>
+      <button class="chip" type="button" data-cat="돈키호테" aria-pressed="false">돈키호테 <span class="n">0</span></button>
+      <button class="chip" type="button" data-cat="드럭스토어" aria-pressed="false">드럭스토어 <span class="n">1</span></button>
+      <button class="chip" type="button" data-cat="여행준비" aria-pressed="false">여행준비 <span class="n">2</span></button>
+    </nav>
+  </div>
+
+  <ul class="list" id="list">
+    <li class="card" data-cat="드럭스토어" data-search="3 03 이쿠세이코센 탄온패치 26매입 붙이면 따뜻해지는 온감 패치. 드럭스토어 파스 코너에서 고르기 전에 미리 챙길 수 있는 한 상자. 드럭스토어">
+      <div class="row">
+        <span class="num" aria-hidden="true">03</span>
+        <div class="body">
+          <h2 class="name">이쿠세이코센 탄온패치 26매입</h2>
+          <p class="desc">붙이면 따뜻해지는 온감 패치. 드럭스토어 파스 코너에서 고르기 전에 미리 챙길 수 있는 한 상자.</p>
+          <p class="price"><b>21,000원</b><span class="chk">2026.12.16 확인</span></p>
+        </div>
+      </div>
+      <div class="tags"><span>드럭스토어</span></div>
+      <p class="srcs">관련 글 <a href="https://today-sujeong.tistory.com/entry/japan-drugstore-shopping-guide" target="_blank" rel="noopener">블로그 3편</a> · <a href="https://youtube.com/shorts/e9-mrPfnU0g" target="_blank" rel="noopener">쇼츠 2편</a></p>
+      <a class="go" href="https://link.coupang.com/a/jvq7zOutQi" target="_blank" rel="noopener noreferrer sponsored">쿠팡에서 보기<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7"></path><path d="M8 7h9v9"></path></svg></a>
+    </li>
+    <li class="card" data-cat="여행준비" data-search="2 02 KORELAN 20인치 기내용 하드캐리어 기내 반입 크기 ABS 하드케이스. 살 것이 늘어나도 마지막 날 짐을 다시 나누지 않게. 여행준비">
+      <div class="row">
+        <span class="num" aria-hidden="true">02</span>
+        <div class="body">
+          <h2 class="name">KORELAN 20인치 기내용 하드캐리어</h2>
+          <p class="desc">기내 반입 크기 ABS 하드케이스. 살 것이 늘어나도 마지막 날 짐을 다시 나누지 않게.</p>
+          <p class="price"><b>26,900원</b><s>46,900원</s><span class="chk">2026.12.16 확인</span></p>
+        </div>
+      </div>
+      <div class="tags"><span>여행준비</span></div>
+      <p class="srcs">관련 글 <a href="https://today-sujeong.tistory.com/entry/japan-drugstore-shopping-guide" target="_blank" rel="noopener">블로그 3편</a> · <a href="https://youtube.com/shorts/e9-mrPfnU0g" target="_blank" rel="noopener">쇼츠 2편</a></p>
+      <a class="go" href="https://link.coupang.com/a/jvq9k6il7Q" target="_blank" rel="noopener noreferrer sponsored">쿠팡에서 보기<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7"></path><path d="M8 7h9v9"></path></svg></a>
+    </li>
+    <li class="card" data-cat="여행준비" data-search="1 01 오지렌 미니 캐리어형 GaN 45W 멀티 플러그 어댑터 충전기 USB-A·C 포트가 붙은 충전기 일체형. 콘센트가 모자랄 때 멀티탭 대신 챙기는 한 개. 여행준비">
+      <div class="row">
+        <span class="num" aria-hidden="true">01</span>
+        <div class="body">
+          <h2 class="name">오지렌 미니 캐리어형 GaN 45W 멀티 플러그 어댑터 충전기</h2>
+          <p class="desc">USB-A·C 포트가 붙은 충전기 일체형. 콘센트가 모자랄 때 멀티탭 대신 챙기는 한 개.</p>
+          <p class="price"><b>24,900원</b><s>45,900원</s><span class="chk">2026.12.16 확인</span></p>
+        </div>
+      </div>
+      <div class="tags"><span>여행준비</span></div>
+      <p class="srcs">관련 글 <a href="https://today-sujeong.tistory.com/entry/japan-drugstore-shopping-guide" target="_blank" rel="noopener">블로그 3편</a> · <a href="https://youtube.com/shorts/e9-mrPfnU0g" target="_blank" rel="noopener">쇼츠 2편</a></p>
+      <a class="go" href="https://link.coupang.com/a/jvq4D5N2Zw" target="_blank" rel="noopener noreferrer sponsored">쿠팡에서 보기<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7"></path><path d="M8 7h9v9"></path></svg></a>
+    </li>
+  </ul>
+
+  <div class="empty" id="empty" hidden><b id="emptyTitle">찾는 상품이 없어요</b><span id="emptyText">다른 번호나 상품명으로 검색해 보세요.</span></div>
+
+  <p class="tip">가격·재고는 수시로 바뀝니다. 결제 전에 링크에서 한 번 더 확인해 주세요.<br>총 <b>3</b>개 상품 · 최종 업데이트 2026.12.16</p>
+
+  <footer>
+    <div class="foot-links">
+      <a href="https://today-sujeong.tistory.com" target="_blank" rel="noopener">✈️ 오늘도 수정중 블로그</a>
+      <a href="https://www.youtube.com/shorts" target="_blank" rel="noopener">▶ 유튜브 쇼츠</a>
+    </div>
+    <p class="disc">이 페이지의 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</p>
+    <p class="copy">ⓒ 오늘도 수정중</p>
+  </footer>
+
+</div>
+
+<script>
+(function(){
+  var q = document.getElementById('q');
+  var clearBtn = document.getElementById('clear');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.card'));
+  var empty = document.getElementById('empty');
+  var emptyTitle = document.getElementById('emptyTitle');
+  var emptyText = document.getElementById('emptyText');
+  var cat = '전체';
+
+  function norm(s){ return (s||'').toLowerCase().replace(/\s+/g,''); }
+
+  function apply(){
+    var needle = norm(q.value);
+    var shown = 0;
+    cards.forEach(function(card){
+      var okCat = (cat === '전체') || (card.getAttribute('data-cat') || '').split('|').indexOf(cat) !== -1;
+      var okQ = !needle || norm(card.getAttribute('data-search')).indexOf(needle) !== -1;
+      var on = okCat && okQ;
+      card.hidden = !on;
+      if(on) shown++;
+    });
+    clearBtn.hidden = q.value.length === 0;
+    if(shown === 0){
+      empty.hidden = false;
+      if(needle){
+        emptyTitle.textContent = '찾는 상품이 없어요';
+        emptyText.textContent = '"' + q.value + '" 로는 아직 등록된 상품이 없어요. 다른 번호나 상품명으로 찾아보세요.';
+      } else if(cat !== '전체'){
+        emptyTitle.textContent = cat + ' 상품은 아직 없어요';
+        emptyText.textContent = '새 쇼츠·글이 올라오면 이 목록에 하나씩 추가됩니다.';
+      }
+    } else {
+      empty.hidden = true;
+    }
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      cat = chip.getAttribute('data-cat');
+      chips.forEach(function(c){ c.setAttribute('aria-pressed', c === chip ? 'true' : 'false'); });
+      apply();
+      window.scrollTo({ top: document.querySelector('.tools').offsetTop - 8, behavior: 'smooth' });
+    });
+  });
+
+  q.addEventListener('input', apply);
+  clearBtn.addEventListener('click', function(){ q.value = ''; q.focus(); apply(); });
+  q.addEventListener('keydown', function(e){ if(e.key === 'Escape'){ q.value=''; apply(); } });
+  apply();
+})();
+</script>
+</body>
+</html>

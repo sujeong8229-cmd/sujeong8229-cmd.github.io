@@ -1,0 +1,58 @@
+{
+  "updated": "2026-12-16",
+  "partner_id": "AF8220484",
+  "disclosure": "이 페이지의 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+  "blog": {
+    "label": "오늘도 수정중 블로그",
+    "url": "https://today-sujeong.tistory.com"
+  },
+  "youtube": {
+    "label": "오늘도 수정중 쇼츠",
+    "url": "https://www.youtube.com/shorts"
+  },
+  "categories": ["전체", "돈키호테", "드럭스토어", "여행준비"],
+  "items": [
+    {
+      "no": 1,
+      "name": "오지렌 미니 캐리어형 GaN 45W 멀티 플러그 어댑터 충전기",
+      "desc": "USB-A·C 포트가 붙은 충전기 일체형. 콘센트가 모자랄 때 멀티탭 대신 챙기는 한 개.",
+      "price": "24,900원",
+      "listPrice": "45,900원",
+      "checkedOn": "2026-12-16",
+      "cats": ["여행준비"],
+      "url": "https://link.coupang.com/a/jvq4D5N2Zw",
+      "sources": [
+        { "label": "블로그 3편", "url": "https://today-sujeong.tistory.com/entry/japan-drugstore-shopping-guide" },
+        { "label": "쇼츠 2편", "url": "https://youtube.com/shorts/e9-mrPfnU0g" }
+      ]
+    },
+    {
+      "no": 2,
+      "name": "KORELAN 20인치 기내용 하드캐리어",
+      "desc": "기내 반입 크기 ABS 하드케이스. 살 것이 늘어나도 마지막 날 짐을 다시 나누지 않게.",
+      "price": "26,900원",
+      "listPrice": "46,900원",
+      "checkedOn": "2026-12-16",
+      "cats": ["여행준비"],
+      "url": "https://link.coupang.com/a/jvq9k6il7Q",
+      "sources": [
+        { "label": "블로그 3편", "url": "https://today-sujeong.tistory.com/entry/japan-drugstore-shopping-guide" },
+        { "label": "쇼츠 2편", "url": "https://youtube.com/shorts/e9-mrPfnU0g" }
+      ]
+    },
+    {
+      "no": 3,
+      "name": "이쿠세이코센 탄온패치 26매입",
+      "desc": "붙이면 따뜻해지는 온감 패치. 드럭스토어 파스 코너에서 고르기 전에 미리 챙길 수 있는 한 상자.",
+      "price": "21,000원",
+      "listPrice": "",
+      "checkedOn": "2026-12-16",
+      "cats": ["드럭스토어"],
+      "url": "https://link.coupang.com/a/jvq7zOutQi",
+      "sources": [
+        { "label": "블로그 3편", "url": "https://today-sujeong.tistory.com/entry/japan-drugstore-shopping-guide" },
+        { "label": "쇼츠 2편", "url": "https://youtube.com/shorts/e9-mrPfnU0g" }
+      ]
+    }
+  ]
+}
