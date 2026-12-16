@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>🧪 너의연구소 | 셀럽·트렌드 추천템 모음</title>
+<meta name="description" content="셀럽이 입었다고 화제가 된 아이템, SNS에서 난리 난 물건을 번호별로 모았습니다. 쇼츠에 나온 제품을 번호로 바로 찾아보세요.">
+<meta name="theme-color" content="#0D1612">
+<meta property="og:title" content="🧪 너의연구소 | 셀럽·트렌드 추천템 모음">
+<meta property="og:description" content="셀럽·트렌드 아이템을 번호별로. 쇼츠에 나온 제품을 번호로 찾아보세요.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://sujeong8229-cmd.github.io/lab/">
+<link rel="canonical" href="https://sujeong8229-cmd.github.io/lab/">
+<link rel="icon" type="image/png" href="assets/lab-favicon.png">
+<link rel="apple-touch-icon" href="assets/lab-logo.png">
+<style>
+:root{
+  --bg:#0C1411; --bg2:#111C17; --card:#16231D; --card-hi:#1B2C24;
+  --line:#27382F; --ink:#F2F7F1; --ink2:#B9C8BD; --muted:#85978B;
+  --lime:#B0EB62; --lime-d:#8ACB3E; --lime-soft:rgba(176,235,98,.12);
+  --sans:"Pretendard","Apple SD Gothic Neo","Malgun Gothic",system-ui,-apple-system,sans-serif;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);line-height:1.68;
+  background-image:radial-gradient(900px 520px at 50% -140px,rgba(176,235,98,.14),transparent 65%);}
+a{color:var(--lime);text-decoration:none}
+.wrap{width:100%;max-width:520px;margin:0 auto;padding:0 18px 60px}
+
+/* profile */
+.top{padding:38px 0 18px;text-align:center}
+.avatar{width:104px;height:104px;border-radius:50%;overflow:hidden;margin:0 auto 14px;
+  border:2px solid rgba(176,235,98,.5);box-shadow:0 0 0 6px rgba(176,235,98,.07)}
+.avatar img{width:100%;height:100%;display:block;object-fit:cover}
+h1{font-size:23px;line-height:1.35;margin:0 0 6px;letter-spacing:-.02em}
+.tagline{margin:0 0 4px;color:var(--lime);font-size:13.5px;font-weight:600;letter-spacing:.01em}
+.sub{margin:0;color:var(--muted);font-size:13px}
+.cta{display:flex;gap:8px;margin:18px 0 0}
+.cta a{flex:1;display:flex;align-items:center;justify-content:center;gap:7px;
+  height:48px;border-radius:12px;font-size:14.5px;font-weight:700}
+.cta .main{background:var(--lime);color:#0C1411}
+.cta .ghost{background:transparent;color:var(--ink);border:1px solid var(--line)}
+.cta a:active{transform:translateY(1px)}
+
+/* guide */
+.guide{margin:22px 0 0;padding:14px 16px;border:1px solid var(--line);border-radius:12px;
+  background:var(--bg2);font-size:12.8px;color:var(--ink2)}
+.guide b{color:var(--lime)}
+
+/* search */
+.searchbox{position:sticky;top:0;z-index:9;background:linear-gradient(var(--bg) 78%,rgba(12,20,17,0));
+  padding:14px 0 10px;margin-top:14px}
+.searchbox input{width:100%;height:46px;border-radius:12px;border:1px solid var(--line);
+  background:var(--card);color:var(--ink);padding:0 44px 0 42px;font-size:14.5px;font-family:inherit;outline:none}
+.searchbox input::placeholder{color:var(--muted)}
+.searchbox .ico{position:absolute;left:14px;top:29px;font-size:15px;opacity:.6}
+.chips{display:flex;gap:7px;overflow-x:auto;padding:2px 0 2px;-webkit-overflow-scrolling:touch;scrollbar-width:none}
+.chips::-webkit-scrollbar{display:none}
+.chip{flex:0 0 auto;padding:8px 14px;border-radius:999px;border:1px solid var(--line);
+  background:var(--card);color:var(--ink2);font-size:12.8px;font-weight:600;cursor:pointer}
+.chip.on{background:var(--lime-soft);border-color:rgba(176,235,98,.55);color:var(--lime)}
+
+/* cards */
+h2.sec{font-size:13px;color:var(--muted);font-weight:700;letter-spacing:.08em;margin:22px 0 10px}
+.list{display:flex;flex-direction:column;gap:10px}
+.item{display:block;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:13px;
+  color:var(--ink)}
+.item:active{background:var(--card-hi)}
+.row{display:flex;gap:12px;align-items:flex-start}
+.thumb{flex:0 0 62px;width:62px;height:62px;border-radius:12px;display:flex;align-items:center;
+  justify-content:center;font-size:27px;background:linear-gradient(150deg,#20342A,#16241D);
+  border:1px solid var(--line)}
+.meta{flex:1;min-width:0}
+.no{display:inline-block;font-size:10.5px;font-weight:800;letter-spacing:.06em;color:var(--lime);
+  background:var(--lime-soft);border-radius:5px;padding:2px 6px;margin-bottom:5px}
+.name{font-size:14.5px;font-weight:700;line-height:1.42;margin:0 0 4px;
+  display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.desc{font-size:12.5px;color:var(--ink2);margin:0;line-height:1.55}
+.foot{display:flex;align-items:center;justify-content:space-between;margin-top:11px;
+  padding-top:11px;border-top:1px dashed var(--line)}
+.price{font-size:14px;font-weight:800;color:var(--ink)}
+.price small{font-weight:600;color:var(--muted);font-size:11.5px;margin-left:5px;text-decoration:line-through}
+.go{display:inline-flex;align-items:center;gap:5px;background:var(--lime);color:#0C1411;
+  font-size:12.5px;font-weight:800;padding:8px 13px;border-radius:9px}
+.empty{text-align:center;color:var(--muted);font-size:13px;padding:26px 0}
+
+/* footer */
+.note{margin:26px 0 0;font-size:11.8px;line-height:1.7;color:var(--muted)}
+.note strong{color:var(--ink2);font-weight:600}
+hr{border:0;border-top:1px solid var(--line);margin:26px 0 16px}
+.smalllinks{display:flex;flex-wrap:wrap;gap:10px;font-size:12px;color:var(--muted)}
+.smalllinks a{color:var(--ink2)}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="top">
+    <div class="avatar"><img src="assets/lab-logo.png" alt="너의연구소"></div>
+    <h1>🧪 너의연구소</h1>
+    <p class="tagline">셀럽·트렌드 추천템 모음</p>
+    <p class="sub">"뭐가 그렇게 중독적이길래" — 그 물건들만 모았습니다</p>
+    <div class="cta">
+      <a class="main" href="https://www.youtube.com/channel/UC2X81llAPsAWOyrH45HBdgw?sub_confirmation=1" target="_blank" rel="noopener">▶ 쇼츠 보러가기</a>
+      <a class="ghost" href="#list">🔍 추천템 보기</a>
+    </div>
+  </header>
+
+  <div class="guide">
+    쇼츠에서 <b>"3번 아이템"</b> 하고 말한 제품은 아래 <b>3번</b>에 있어요. 번호나 제품 이름으로 검색해도 됩니다. 가격은 <b>2026년 12월 16일 확인</b> 기준이고, 쿠팡에서 수시로 바뀝니다.
+  </div>
+
+  <div class="searchbox">
+    <span class="ico">🔍</span>
+    <input id="q" type="search" inputmode="search" placeholder="번호(예: 2) 또는 제품명으로 찾기" aria-label="번호 또는 제품명으로 찾기">
+    <div class="chips" id="chips">
+      <button class="chip on" data-cat="all">전체</button>
+      <button class="chip" data-cat="outer">겨울 아우터</button>
+      <button class="chip" data-cat="hat">모자·잡화</button>
+    </div>
+  </div>
+
+  <h2 class="sec" id="list">추천템 목록</h2>
+  <div class="list" id="list-body">
+
+    <a class="item" href="https://link.coupang.com/a/jw3qE410gK" target="_blank" rel="noopener noreferrer sponsored"
+       data-cat="outer" data-name="마뗑킴 아이콘 로고 다운 점퍼 숏패딩 김채원 패딩" data-no="3">
+      <div class="row">
+        <div class="thumb">🧥</div>
+        <div class="meta">
+          <span class="no">NO.3</span>
+          <p class="name">마뗑킴 아이콘 로고 다운 점퍼 26FW</p>
+          <p class="desc">르세라핌 김채원이 26FW 캠페인 화보에서 입은 그 패딩. 공식몰은 대부분 품절이고, 쿠팡 국내매장정품이 남아 있습니다.</p>
+        </div>
+      </div>
+      <div class="foot">
+        <span class="price">249,000원 <small>298,000원</small></span>
+        <span class="go">쿠팡에서 보기 →</span>
+      </div>
+    </a>
+
+    <a class="item" href="https://link.coupang.com/a/jw3sehK0n6" target="_blank" rel="noopener noreferrer sponsored"
+       data-cat="hat" data-name="MLB 고양이귀 비니 미야옹 모자 카리나" data-no="2">
+      <div class="row">
+        <div class="thumb">🧢</div>
+        <div class="meta">
+          <span class="no">NO.2</span>
+          <p class="name">MLB 비니 고양이귀 미야옹 모자</p>
+          <p class="desc">에스파 카리나가 쓰고 품절과 재입고를 반복한 그 모자. 검색량이 16만 회 넘게 찍힌 장본인입니다.</p>
+        </div>
+      </div>
+      <div class="foot">
+        <span class="price">46,000원</span>
+        <span class="go">쿠팡에서 보기 →</span>
+      </div>
+    </a>
+
+    <a class="item" href="https://link.coupang.com/a/jw3tVuoS2m" target="_blank" rel="noopener noreferrer sponsored"
+       data-cat="outer" data-name="밤비 퍼 자켓 사슴무늬 인조퍼 장원영 밤비코어" data-no="1">
+      <div class="row">
+        <div class="thumb">🦌</div>
+        <div class="meta">
+          <span class="no">NO.1</span>
+          <p class="name">바이플로우 밤비퍼자켓 (사슴무늬 인조퍼)</p>
+          <p class="desc">아이브 장원영·레이의 착장으로 퍼진 '밤비코어'. 로라로라 정품은 29CM에서만 팔고, 쿠팡에는 같은 사슴무늬 인조퍼가 10만 원대에 있습니다.</p>
+        </div>
+      </div>
+      <div class="foot">
+        <span class="price">101,370원 <small>109,000원</small></span>
+        <span class="go">쿠팡에서 보기 →</span>
+      </div>
+    </a>
+
+  </div>
+  <p class="empty" id="empty" hidden>검색 결과가 없어요. 번호(1~3)나 제품 이름으로 다시 찾아보세요.</p>
+
+  <hr>
+  <p class="note">
+    <strong>대가성 고지</strong><br>
+    이 페이지의 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다. 구매 가격에는 영향이 없습니다.
+  </p>
+  <p class="note">
+    <strong>가격·재고 안내</strong><br>
+    표시된 가격은 2026년 12월 16일 쿠팡에서 확인한 값이며, 판매처 사정에 따라 수시로 바뀝니다. 최종 가격과 배송 조건은 링크를 열어 확인해 주세요. 셀럽 착용 사실은 공개된 보도(한국경제 2026.12.02·12.13)를 근거로 적었고, 해당 브랜드·연예인과 이 페이지는 아무런 제휴 관계가 없습니다.
+  </p>
+  <div class="smalllinks">
+    <a href="https://www.youtube.com/channel/UC2X81llAPsAWOyrH45HBdgw" target="_blank" rel="noopener">유튜브 쇼츠</a>
+    <a href="https://www.youtube.com/channel/UC2X81llAPsAWOyrH45HBdgw?sub_confirmation=1" target="_blank" rel="noopener">구독하기</a>
+  </div>
+
+</div>
+
+<script>
+(function(){
+  var q = document.getElementById('q');
+  var chips = document.getElementById('chips');
+  var items = Array.prototype.slice.call(document.querySelectorAll('.item'));
+  var empty = document.getElementById('empty');
+  var cat = 'all';
+  function apply(){
+    var t = (q.value||'').trim().toLowerCase();
+    var shown = 0;
+    items.forEach(function(el){
+      var okCat = (cat === 'all') || (el.getAttribute('data-cat') === cat);
+      var name = (el.getAttribute('data-name')||'') + ' ' + (el.getAttribute('data-no')||'');
+      var okText = !t || name.toLowerCase().indexOf(t) > -1;
+      var show = okCat && okText;
+      el.style.display = show ? '' : 'none';
+      if (show) shown++;
+    });
+    empty.hidden = shown > 0;
+  }
+  q.addEventListener('input', apply);
+  chips.addEventListener('click', function(e){
+    var b = e.target.closest('.chip'); if(!b) return;
+    Array.prototype.forEach.call(chips.querySelectorAll('.chip'), function(c){ c.classList.remove('on'); });
+    b.classList.add('on'); cat = b.getAttribute('data-cat'); apply();
+  });
+})();
+</script>
+</body>
+</html>
