@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "partner_id": "AF8220484",
   "disclosure": "이 페이지의 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
   "blog": {
@@ -10,7 +10,12 @@
     "label": "오늘도 수정중 쇼츠",
     "url": "https://www.youtube.com/shorts"
   },
-  "categories": ["전체", "돈키호테", "드럭스토어", "여행준비"],
+  "categories": [
+    "전체",
+    "돈키호테",
+    "드럭스토어",
+    "여행준비"
+  ],
   "items": [
     {
       "no": 1,
@@ -19,11 +24,23 @@
       "price": "24,900원",
       "listPrice": "45,900원",
       "checkedOn": "2026-12-16",
-      "cats": ["여행준비"],
+      "cats": [
+        "여행준비"
+      ],
       "url": "https://link.coupang.com/a/jvq4D5N2Zw",
       "sources": [
-        { "label": "블로그 3편", "url": "https://today-sujeong.tistory.com/entry/japan-drugstore-shopping-guide" },
-        { "label": "쇼츠 2편", "url": "https://youtube.com/shorts/e9-mrPfnU0g" }
+        {
+          "label": "블로그 3편",
+          "url": "https://today-sujeong.tistory.com/entry/japan-drugstore-shopping-guide"
+        },
+        {
+          "label": "쇼츠 2편",
+          "url": "https://youtube.com/shorts/e9-mrPfnU0g"
+        },
+        {
+          "label": "쇼츠 3편",
+          "url": "https://youtube.com/shorts/viyhAZNkyj4"
+        }
       ]
     },
     {
@@ -33,11 +50,23 @@
       "price": "26,900원",
       "listPrice": "46,900원",
       "checkedOn": "2026-12-16",
-      "cats": ["여행준비"],
+      "cats": [
+        "여행준비"
+      ],
       "url": "https://link.coupang.com/a/jvq9k6il7Q",
       "sources": [
-        { "label": "블로그 3편", "url": "https://today-sujeong.tistory.com/entry/japan-drugstore-shopping-guide" },
-        { "label": "쇼츠 2편", "url": "https://youtube.com/shorts/e9-mrPfnU0g" }
+        {
+          "label": "블로그 3편",
+          "url": "https://today-sujeong.tistory.com/entry/japan-drugstore-shopping-guide"
+        },
+        {
+          "label": "쇼츠 2편",
+          "url": "https://youtube.com/shorts/e9-mrPfnU0g"
+        },
+        {
+          "label": "쇼츠 3편",
+          "url": "https://youtube.com/shorts/viyhAZNkyj4"
+        }
       ]
     },
     {
@@ -47,11 +76,23 @@
       "price": "21,000원",
       "listPrice": "",
       "checkedOn": "2026-12-16",
-      "cats": ["드럭스토어"],
+      "cats": [
+        "드럭스토어"
+      ],
       "url": "https://link.coupang.com/a/jvq7zOutQi",
       "sources": [
-        { "label": "블로그 3편", "url": "https://today-sujeong.tistory.com/entry/japan-drugstore-shopping-guide" },
-        { "label": "쇼츠 2편", "url": "https://youtube.com/shorts/e9-mrPfnU0g" }
+        {
+          "label": "블로그 3편",
+          "url": "https://today-sujeong.tistory.com/entry/japan-drugstore-shopping-guide"
+        },
+        {
+          "label": "쇼츠 2편",
+          "url": "https://youtube.com/shorts/e9-mrPfnU0g"
+        },
+        {
+          "label": "쇼츠 3편",
+          "url": "https://youtube.com/shorts/viyhAZNkyj4"
+        }
       ]
     }
   ]
