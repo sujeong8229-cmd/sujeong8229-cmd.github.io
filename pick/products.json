@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "partner_id": "AF8220484",
   "disclosure": "이 페이지의 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
   "blog": {
@@ -44,6 +44,10 @@
         {
           "label": "쇼츠 4편",
           "url": "https://youtube.com/shorts/SSTgdBkLeU4"
+        },
+        {
+          "label": "쇼츠 5편",
+          "url": "https://youtube.com/shorts/fs7p6r88XUA"
         }
       ]
     },
@@ -74,6 +78,10 @@
         {
           "label": "쇼츠 4편",
           "url": "https://youtube.com/shorts/SSTgdBkLeU4"
+        },
+        {
+          "label": "쇼츠 5편",
+          "url": "https://youtube.com/shorts/fs7p6r88XUA"
         }
       ]
     },
@@ -104,6 +112,10 @@
         {
           "label": "쇼츠 4편",
           "url": "https://youtube.com/shorts/SSTgdBkLeU4"
+        },
+        {
+          "label": "쇼츠 5편",
+          "url": "https://youtube.com/shorts/fs7p6r88XUA"
         }
       ]
     }
