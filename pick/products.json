@@ -15,7 +15,8 @@
     "돈키호테",
     "드럭스토어",
     "편의점",
-    "여행준비"
+    "여행준비",
+    "공연준비"
   ],
   "items": [
     {
@@ -507,6 +508,60 @@
         {
           "label": "블로그 도쿄 1박 2일",
           "url": "https://today-sujeong.tistory.com/entry/tokyo-1n2d-real-travel-story"
+        }
+      ]
+    },
+    {
+      "no": 25,
+      "name": "앤커 파워뱅크 10000mAh 22.5W (A1257)",
+      "desc": "기내 반입 OK, C타입 케이블 일체형 보조배터리. 콘서트 대기·촬영에 배터리 걱정 없이.",
+      "price": "32,900원",
+      "listPrice": "34,990원",
+      "checkedOn": "2026-12-20",
+      "cats": [
+        "공연준비"
+      ],
+      "url": "https://link.coupang.com/a/jDubJ8lpgi",
+      "sources": [
+        {
+          "label": "블로그 데이식스 콘서트 후기",
+          "url": "https://today-sujeong.tistory.com/entry/day6-the-present-concert-review-2026"
+        }
+      ]
+    },
+    {
+      "no": 26,
+      "name": "불곰하사 포켓형 핫핸드 손난로 핫팩 100g, 30개",
+      "desc": "12월 밤 공연 대기할 때 손에 쥐고 있기 좋은 100g 포켓 핫팩 30개.",
+      "price": "8,970원",
+      "listPrice": "12,900원",
+      "checkedOn": "2026-12-20",
+      "cats": [
+        "공연준비"
+      ],
+      "url": "https://link.coupang.com/a/jDufovpAUC",
+      "sources": [
+        {
+          "label": "블로그 데이식스 콘서트 후기",
+          "url": "https://today-sujeong.tistory.com/entry/day6-the-present-concert-review-2026"
+        }
+      ]
+    },
+    {
+      "no": 27,
+      "name": "롯데제과 목캔디 허브민트, 217g, 2개",
+      "desc": "떼창·응원하다 쉬어 버린 목에 챙겨 먹기 좋은 허브민트 목캔디.",
+      "price": "7,320원",
+      "listPrice": "",
+      "checkedOn": "2026-12-20",
+      "cats": [
+        "공연준비"
+      ],
+      "url": "https://link.coupang.com/a/jDuiIeqK1A",
+      "sources": [
+        {
+          "label": "블로그 데이식스 콘서트 후기",
+          "url": "https://today-sujeong.tistory.com/entry/day6-the-present-concert-review-2026"
         }
       ]
     }
