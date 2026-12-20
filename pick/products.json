@@ -564,6 +564,60 @@
           "url": "https://today-sujeong.tistory.com/entry/day6-the-present-concert-review-2026"
         }
       ]
+    },
+    {
+      "no": 28,
+      "name": "[전지역 eSIM] 일본이심 완전무제한 데이터 5G (4일)",
+      "desc": "QR로 설치하는 일본 eSIM. 4일 동안 매일 고속 완전무제한이라 지도·번역을 아낌없이 써요.",
+      "price": "9,820원",
+      "listPrice": "",
+      "checkedOn": "2026-12-20",
+      "cats": [
+        "여행준비"
+      ],
+      "url": "https://link.coupang.com/a/jDDMoj0Gbs",
+      "sources": [
+        {
+          "label": "블로그 일본 유심·eSIM 비교",
+          "url": "https://today-sujeong.tistory.com/entry/japan-sim-esim-pocket-wifi-2026"
+        }
+      ]
+    },
+    {
+      "no": 29,
+      "name": "SoftBank 코코 일본유심 (4일, 매일 LTE 3GB 후 저속 무제한)",
+      "desc": "유심만 갈아 끼우면 되는 일본 SoftBank 유심. 매일 LTE 3GB 뒤 저속 무제한으로 4일 사용.",
+      "price": "8,590원",
+      "listPrice": "14,900원",
+      "checkedOn": "2026-12-20",
+      "cats": [
+        "여행준비"
+      ],
+      "url": "https://link.coupang.com/a/jDDNGAm9sW",
+      "sources": [
+        {
+          "label": "블로그 일본 유심·eSIM 비교",
+          "url": "https://today-sujeong.tistory.com/entry/japan-sim-esim-pocket-wifi-2026"
+        }
+      ]
+    },
+    {
+      "no": 30,
+      "name": "일본 포켓와이파이 완전 무제한 LTE 택배수령 (1일)",
+      "desc": "한 대로 여러 기기가 함께 쓰는 일본 포켓와이파이. 하루 단위 대여, 택배 수령·반납(배송비 3,000원 별도).",
+      "price": "5,900원",
+      "listPrice": "9,100원",
+      "checkedOn": "2026-12-20",
+      "cats": [
+        "여행준비"
+      ],
+      "url": "https://link.coupang.com/a/jDDO4t4ZnE",
+      "sources": [
+        {
+          "label": "블로그 일본 유심·eSIM 비교",
+          "url": "https://today-sujeong.tistory.com/entry/japan-sim-esim-pocket-wifi-2026"
+        }
+      ]
     }
   ]
 }
