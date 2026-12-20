@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "partner_id": "AF8220484",
   "disclosure": "이 페이지의 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
   "blog": {
@@ -14,6 +14,7 @@
     "전체",
     "돈키호테",
     "드럭스토어",
+    "편의점",
     "여행준비"
   ],
   "items": [
@@ -30,8 +31,8 @@
       "url": "https://link.coupang.com/a/jvq4D5N2Zw",
       "sources": [
         {
-          "label": "블로그 3편",
-          "url": "https://today-sujeong.tistory.com/entry/japan-drugstore-shopping-guide"
+          "label": "블로그 1편",
+          "url": "https://today-sujeong.tistory.com/1"
         },
         {
           "label": "쇼츠 2편",
@@ -64,8 +65,8 @@
       "url": "https://link.coupang.com/a/jvq9k6il7Q",
       "sources": [
         {
-          "label": "블로그 3편",
-          "url": "https://today-sujeong.tistory.com/entry/japan-drugstore-shopping-guide"
+          "label": "블로그 1편",
+          "url": "https://today-sujeong.tistory.com/1"
         },
         {
           "label": "쇼츠 2편",
@@ -98,8 +99,8 @@
       "url": "https://link.coupang.com/a/jvq7zOutQi",
       "sources": [
         {
-          "label": "블로그 3편",
-          "url": "https://today-sujeong.tistory.com/entry/japan-drugstore-shopping-guide"
+          "label": "블로그 1편",
+          "url": "https://today-sujeong.tistory.com/1"
         },
         {
           "label": "쇼츠 2편",
@@ -116,6 +117,384 @@
         {
           "label": "쇼츠 5편",
           "url": "https://youtube.com/shorts/LnaRdq0Rkf0"
+        }
+      ]
+    },
+    {
+      "no": 4,
+      "name": "캔메이크 크림 치크 (24 피치 무스)",
+      "desc": "은은한 발색의 크림 타입 치크. 돈키호테 화장품 코너에서 자주 눈에 띄는 일본 치크예요.",
+      "price": "10,500원",
+      "listPrice": "14,000원",
+      "checkedOn": "2026-12-20",
+      "cats": [
+        "돈키호테"
+      ],
+      "url": "https://link.coupang.com/a/jCW5yQHeiO",
+      "sources": [
+        {
+          "label": "블로그 2편",
+          "url": "https://today-sujeong.tistory.com/entry/japan-donquijote-shopping-best-30"
+        }
+      ]
+    },
+    {
+      "no": 5,
+      "name": "자가리코 사라다맛 12개입 한 박스",
+      "desc": "57g짜리 12개입 한 박스. 하나씩 꺼내 먹기 좋은 일본 감자 스낵이에요.",
+      "price": "19,880원",
+      "listPrice": "20,090원",
+      "checkedOn": "2026-12-20",
+      "cats": [
+        "돈키호테"
+      ],
+      "url": "https://link.coupang.com/a/jCW685GY4y",
+      "sources": [
+        {
+          "label": "블로그 2편",
+          "url": "https://today-sujeong.tistory.com/entry/japan-donquijote-shopping-best-30"
+        }
+      ]
+    },
+    {
+      "no": 6,
+      "name": "도쿄바나나 오리지널 8개입",
+      "desc": "도쿄 기념품으로 유명한 바나나 카스테라. 8개입 490g이라 돌아와서 나눠 먹기 좋아요.",
+      "price": "19,900원",
+      "listPrice": "",
+      "checkedOn": "2026-12-20",
+      "cats": [
+        "돈키호테"
+      ],
+      "url": "https://link.coupang.com/a/jCW9btP22m",
+      "sources": [
+        {
+          "label": "블로그 2편",
+          "url": "https://today-sujeong.tistory.com/entry/japan-donquijote-shopping-best-30"
+        }
+      ]
+    },
+    {
+      "no": 7,
+      "name": "센카 퍼펙트 휩 페이셜 워시 120g 4개",
+      "desc": "쫀쫀한 거품이 잘 올라오는 일본 클렌징폼. 120g이 네 개라 다 쓴 뒤에도 한동안 쓸 수 있어요.",
+      "price": "20,440원",
+      "listPrice": "35,200원",
+      "checkedOn": "2026-12-20",
+      "cats": [
+        "드럭스토어"
+      ],
+      "url": "https://link.coupang.com/a/jCWO3wuwGi",
+      "sources": [
+        {
+          "label": "블로그 3편",
+          "url": "https://today-sujeong.tistory.com/entry/japan-drugstore-shopping-guide"
+        }
+      ]
+    },
+    {
+      "no": 8,
+      "name": "비오레 UV 아쿠아리치 워터리 에센스 50g",
+      "desc": "가볍게 발리는 타입의 일본 선크림. SPF50+ PA++++, 50g 한 통이에요.",
+      "price": "12,960원",
+      "listPrice": "18,000원",
+      "checkedOn": "2026-12-20",
+      "cats": [
+        "드럭스토어"
+      ],
+      "url": "https://link.coupang.com/a/jCWV3cwQuW",
+      "sources": [
+        {
+          "label": "블로그 3편",
+          "url": "https://today-sujeong.tistory.com/entry/japan-drugstore-shopping-guide"
+        }
+      ]
+    },
+    {
+      "no": 9,
+      "name": "라이온 휴족시간 쿨링시트 18매입",
+      "desc": "다리나 발바닥에 붙여 두는 쿨링 젤 시트. 하루 종일 걸은 날 붙이기 좋아요.",
+      "price": "14,300원",
+      "listPrice": "22,300원",
+      "checkedOn": "2026-12-20",
+      "cats": [
+        "드럭스토어"
+      ],
+      "url": "https://link.coupang.com/a/jCWZjjc3y0",
+      "sources": [
+        {
+          "label": "블로그 3편",
+          "url": "https://today-sujeong.tistory.com/entry/japan-drugstore-shopping-guide"
+        }
+      ]
+    },
+    {
+      "no": 10,
+      "name": "우마이봉 콘스프·초코·멘타이맛 45개",
+      "desc": "한 개에 100엔 안팎인 막대 모양 과자. 맛 세 가지가 15개씩, 모두 45개 들었어요.",
+      "price": "21,900원",
+      "listPrice": "39,800원",
+      "checkedOn": "2026-12-20",
+      "cats": [
+        "편의점"
+      ],
+      "url": "https://link.coupang.com/a/jCXaIDIBBk",
+      "sources": [
+        {
+          "label": "블로그 4편",
+          "url": "https://today-sujeong.tistory.com/entry/japan-convenience-store-snacks-best-30"
+        }
+      ]
+    },
+    {
+      "no": 11,
+      "name": "컵누들 오리지널 20개입 한 박스",
+      "desc": "일본 편의점에서 자주 보는 컵라면. 오리지널 20개입 한 박스예요.",
+      "price": "38,840원",
+      "listPrice": "",
+      "checkedOn": "2026-12-20",
+      "cats": [
+        "편의점"
+      ],
+      "url": "https://link.coupang.com/a/jCXdrB9Mku",
+      "sources": [
+        {
+          "label": "블로그 4편",
+          "url": "https://today-sujeong.tistory.com/entry/japan-convenience-store-snacks-best-30"
+        }
+      ]
+    },
+    {
+      "no": 12,
+      "name": "일본 킷캣 미니 말차 라떼맛 10개입 3봉지",
+      "desc": "말차 라떼 맛이 도는 미니 킷캣. 10개입 한 봉지가 세 개 들어 있어요.",
+      "price": "15,220원",
+      "listPrice": "17,640원",
+      "checkedOn": "2026-12-20",
+      "cats": [
+        "편의점"
+      ],
+      "url": "https://link.coupang.com/a/jCXe4gtd8K",
+      "sources": [
+        {
+          "label": "블로그 4편",
+          "url": "https://today-sujeong.tistory.com/entry/japan-convenience-store-snacks-best-30"
+        }
+      ]
+    },
+    {
+      "no": 13,
+      "name": "카스토리 RFID 차단 여권케이스",
+      "desc": "여권과 영수증을 같이 넣는 RFID 차단 여권 지갑. 면세 쇼핑 갈 때 미리 챙기기 좋아요.",
+      "price": "6,800원",
+      "listPrice": "",
+      "checkedOn": "2026-12-20",
+      "cats": [
+        "여행준비"
+      ],
+      "url": "https://link.coupang.com/a/jCXgFpuyHY",
+      "sources": [
+        {
+          "label": "블로그 5편",
+          "url": "https://today-sujeong.tistory.com/entry/japan-tax-free-shopping-guide-2026"
+        }
+      ]
+    },
+    {
+      "no": 14,
+      "name": "24H LAB 접이식 대용량 보스턴백",
+      "desc": "면세품을 담아 오기 좋은 캐리어 결합형 접이식 보스턴백.",
+      "price": "12,300원",
+      "listPrice": "25,900원",
+      "checkedOn": "2026-12-20",
+      "cats": [
+        "여행준비"
+      ],
+      "url": "https://link.coupang.com/a/jCXihjfNbE",
+      "sources": [
+        {
+          "label": "블로그 5편",
+          "url": "https://today-sujeong.tistory.com/entry/japan-tax-free-shopping-guide-2026"
+        }
+      ]
+    },
+    {
+      "no": 15,
+      "name": "온티오 휴대용 수하물 저울",
+      "desc": "50kg까지 재는 스트랩형 디지털 손저울. 공항에서 짐 무게 재볼 때 쓰기 좋아요.",
+      "price": "13,600원",
+      "listPrice": "32,000원",
+      "checkedOn": "2026-12-20",
+      "cats": [
+        "여행준비"
+      ],
+      "url": "https://link.coupang.com/a/jCXjMxqMwK",
+      "sources": [
+        {
+          "label": "블로그 5편",
+          "url": "https://today-sujeong.tistory.com/entry/japan-tax-free-shopping-guide-2026"
+        }
+      ]
+    },
+    {
+      "no": 16,
+      "name": "지갑 없이 바로찍는 교통카드 키링",
+      "desc": "스이카를 걸어 두고 개찰구에 대는 교통카드 키링.",
+      "price": "6,400원",
+      "listPrice": "7,850원",
+      "checkedOn": "2026-12-20",
+      "cats": [
+        "여행준비"
+      ],
+      "url": "https://link.coupang.com/a/jCXmdoNRw4",
+      "sources": [
+        {
+          "label": "블로그 6편",
+          "url": "https://today-sujeong.tistory.com/entry/tokyo-3n4d-transport-pass-guide-2026"
+        }
+      ]
+    },
+    {
+      "no": 17,
+      "name": "와일드 몬스터 일본 엔화 동전지갑",
+      "desc": "1엔부터 500엔까지 모으는 미니 동전지갑. 일본 여행 준비물로 좋아요.",
+      "price": "9,900원",
+      "listPrice": "17,900원",
+      "checkedOn": "2026-12-20",
+      "cats": [
+        "여행준비"
+      ],
+      "url": "https://link.coupang.com/a/jCXnIkHj40",
+      "sources": [
+        {
+          "label": "블로그 6편",
+          "url": "https://today-sujeong.tistory.com/entry/tokyo-3n4d-transport-pass-guide-2026"
+        }
+      ]
+    },
+    {
+      "no": 18,
+      "name": "유심사 일본 유심칩 4일 무제한",
+      "desc": "공항에 내려 바로 꽂아 쓰는 일본 데이터 유심. 4일 무제한이에요.",
+      "price": "11,300원",
+      "listPrice": "",
+      "checkedOn": "2026-12-20",
+      "cats": [
+        "여행준비"
+      ],
+      "url": "https://link.coupang.com/a/jCXpodYLYW",
+      "sources": [
+        {
+          "label": "블로그 6편",
+          "url": "https://today-sujeong.tistory.com/entry/tokyo-3n4d-transport-pass-guide-2026"
+        }
+      ]
+    },
+    {
+      "no": 19,
+      "name": "포시즌 맥세이프 셀카봉 삼각대",
+      "desc": "블루투스 리모컨이 달린 맥세이프 셀카봉 삼각대. 전망대에서 인생샷 남기기 좋아요.",
+      "price": "31,910원",
+      "listPrice": "39,800원",
+      "checkedOn": "2026-12-20",
+      "cats": [
+        "여행준비"
+      ],
+      "url": "https://link.coupang.com/a/jCXrC4jYdg",
+      "sources": [
+        {
+          "label": "블로그 7편",
+          "url": "https://today-sujeong.tistory.com/entry/tokyo-attractions-observatories-best-10-2026"
+        }
+      ]
+    },
+    {
+      "no": 20,
+      "name": "닥터메모리 아치 쿠션 인솔",
+      "desc": "아치를 받쳐 주는 쿠션 깔창. 하루에 만 보씩 걷는 날 신발에 넣기 좋아요.",
+      "price": "9,590원",
+      "listPrice": "28,000원",
+      "checkedOn": "2026-12-20",
+      "cats": [
+        "여행준비"
+      ],
+      "url": "https://link.coupang.com/a/jCXtrV0jVk",
+      "sources": [
+        {
+          "label": "블로그 7편",
+          "url": "https://today-sujeong.tistory.com/entry/tokyo-attractions-observatories-best-10-2026"
+        }
+      ]
+    },
+    {
+      "no": 21,
+      "name": "해피데이 포켓형 핫팩 100g 30개",
+      "desc": "포켓에 넣는 100g 핫팩 30개. 12월 도쿄 아침·밤에 꺼내 쓰기 좋아요.",
+      "price": "11,070원",
+      "listPrice": "21,000원",
+      "checkedOn": "2026-12-20",
+      "cats": [
+        "여행준비"
+      ],
+      "url": "https://link.coupang.com/a/jC7QTWRFAW",
+      "sources": [
+        {
+          "label": "블로그 7편",
+          "url": "https://today-sujeong.tistory.com/entry/tokyo-attractions-observatories-best-10-2026"
+        }
+      ]
+    },
+    {
+      "no": 22,
+      "name": "팬톤 PD 22.5W 고속충전 케이블 일체형 보조배터리 10000mAh",
+      "desc": "케이블을 따로 챙기지 않아도 되는 일체형 보조배터리. 10000mAh에 PD 22.5W 고속충전을 지원해요.",
+      "price": "18,900원",
+      "listPrice": "24,900원",
+      "checkedOn": "2026-12-20",
+      "cats": [
+        "여행준비"
+      ],
+      "url": "https://link.coupang.com/a/jC7UcUXaXk",
+      "sources": [
+        {
+          "label": "블로그 도쿄 1박 2일",
+          "url": "https://today-sujeong.tistory.com/entry/tokyo-1n2d-real-travel-story"
+        }
+      ]
+    },
+    {
+      "no": 23,
+      "name": "우디우디 여행용 기내용 메모리폼 목베개 쿠션 (EVA 마카롱 케이스)",
+      "desc": "전용 EVA 케이스가 함께 오는 메모리폼 기내용 목베개.",
+      "price": "23,900원",
+      "listPrice": "29,000원",
+      "checkedOn": "2026-12-20",
+      "cats": [
+        "여행준비"
+      ],
+      "url": "https://link.coupang.com/a/jC7XEVg0M8",
+      "sources": [
+        {
+          "label": "블로그 도쿄 1박 2일",
+          "url": "https://today-sujeong.tistory.com/entry/tokyo-1n2d-real-travel-story"
+        }
+      ]
+    },
+    {
+      "no": 24,
+      "name": "니드잇 여행용 압축 파우치 4종 세트",
+      "desc": "S·M·L·XL 네 가지 사이즈로 구성된 여행용 압축 파우치 세트. 지퍼로 옷을 눌러 담아요.",
+      "price": "8,900원",
+      "listPrice": "21,900원",
+      "checkedOn": "2026-12-20",
+      "cats": [
+        "여행준비"
+      ],
+      "url": "https://link.coupang.com/a/jC71Lw4umi",
+      "sources": [
+        {
+          "label": "블로그 도쿄 1박 2일",
+          "url": "https://today-sujeong.tistory.com/entry/tokyo-1n2d-real-travel-story"
         }
       ]
     }
