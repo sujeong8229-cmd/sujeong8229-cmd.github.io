@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "partner_id": "AF8220484",
   "disclosure": "이 페이지의 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
   "blog": {
@@ -16,7 +16,8 @@
     "드럭스토어",
     "편의점",
     "여행준비",
-    "공연준비"
+    "공연준비",
+    "일본먹거리"
   ],
   "items": [
     {
@@ -616,6 +617,60 @@
         {
           "label": "블로그 일본 유심·eSIM 비교",
           "url": "https://today-sujeong.tistory.com/entry/japan-sim-esim-pocket-wifi-2026"
+        }
+      ]
+    },
+    {
+      "no": 31,
+      "name": "에디슨 성인용 젓가락 + 케이스 세트 (브라운 젓가락·화이트 케이스)",
+      "desc": "휴대용 케이스가 함께 오는 성인용 젓가락 세트. 도쿄 편의점 음식부터 이자카야까지, 가방에 하나 넣어 두기 좋아요.",
+      "price": "9,250원",
+      "listPrice": "18,330원",
+      "checkedOn": "2026-12-21",
+      "cats": [
+        "여행준비"
+      ],
+      "url": "https://link.coupang.com/a/jDZ9gShhEy",
+      "sources": [
+        {
+          "label": "블로그 도쿄 찐맛집·이자카야 BEST 15",
+          "url": "https://today-sujeong.tistory.com/entry/tokyo-local-restaurants-izakaya-best-15-2026"
+        }
+      ]
+    },
+    {
+      "no": 32,
+      "name": "에스앤비 오로시 생와사비 43g, 2개",
+      "desc": "스시·회에 곁들이는 튜브형 생와사비 43g 두 개. 도쿄에서 먹은 맛을 집에서 이어 가기 좋아요.",
+      "price": "6,900원",
+      "listPrice": "",
+      "checkedOn": "2026-12-21",
+      "cats": [
+        "일본먹거리"
+      ],
+      "url": "https://link.coupang.com/a/jD0a6L81yS",
+      "sources": [
+        {
+          "label": "블로그 도쿄 찐맛집·이자카야 BEST 15",
+          "url": "https://today-sujeong.tistory.com/entry/tokyo-local-restaurants-izakaya-best-15-2026"
+        }
+      ]
+    },
+    {
+      "no": 33,
+      "name": "아지노모토 혼다시 병, 2개, 60g",
+      "desc": "일본 가정식 국물 맛을 내는 혼다시 병 60g 두 개. 돈카츠 차즈케·국물 요리에 한 스푼이면 돼요.",
+      "price": "8,160원",
+      "listPrice": "13,210원",
+      "checkedOn": "2026-12-21",
+      "cats": [
+        "일본먹거리"
+      ],
+      "url": "https://link.coupang.com/a/jD0c2cD2Yu",
+      "sources": [
+        {
+          "label": "블로그 도쿄 찐맛집·이자카야 BEST 15",
+          "url": "https://today-sujeong.tistory.com/entry/tokyo-local-restaurants-izakaya-best-15-2026"
         }
       ]
     }
