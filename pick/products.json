@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "partner_id": "AF8220484",
   "disclosure": "이 페이지의 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
   "blog": {
@@ -683,6 +683,60 @@
         {
           "label": "쇼츠 7편",
           "url": "https://youtube.com/shorts/L_IQ-4629w0"
+        }
+      ]
+    },
+    {
+      "no": 34,
+      "name": "코멧 다용도 방수 파우치 3종 세트",
+      "desc": "온천·물놀이할 때 젖은 옷과 세면도구를 나눠 담는 방수 파우치 3종 세트. 가마쿠라 바다나 하코네 온천 다녀올 때 가방에 하나 넣어 두기 좋아요.",
+      "price": "7,490원",
+      "listPrice": "8,900원",
+      "checkedOn": "2026-12-22",
+      "cats": [
+        "여행준비"
+      ],
+      "url": "https://link.coupang.com/a/jFFdD8eYmq",
+      "sources": [
+        {
+          "label": "블로그 도쿄 근교 당일치기 3대 코스",
+          "url": "https://today-sujeong.tistory.com/entry/tokyo-day-trip-kamakura-hakone-kawagoe-2026"
+        }
+      ]
+    },
+    {
+      "no": 35,
+      "name": "다니루스 초경량 접이식 등산 방석 방수 1+1 (카키, 블랙)",
+      "desc": "하코네 오와쿠다니·가와고에 거리처럼 오래 서 있거나 걷는 날 바닥에 깔기 좋은 접이식 방수 방석 두 개. 접어서 가볍게 들고 다닐 수 있어요.",
+      "price": "8,900원",
+      "listPrice": "15,000원",
+      "checkedOn": "2026-12-22",
+      "cats": [
+        "여행준비"
+      ],
+      "url": "https://link.coupang.com/a/jFFjDy6RZQ",
+      "sources": [
+        {
+          "label": "블로그 도쿄 근교 당일치기 3대 코스",
+          "url": "https://today-sujeong.tistory.com/entry/tokyo-day-trip-kamakura-hakone-kawagoe-2026"
+        }
+      ]
+    },
+    {
+      "no": 36,
+      "name": "코멧 UV 99.9% 자외선 차단 초경량 5단 미니 우산 (양산 겸용 + 커버)",
+      "desc": "에노시마 해안·가마쿠라 대불 앞처럼 햇볕이 강한 날 쓰기 좋은 5단 미니 양산. 커버가 함께 오고 가방에 쏙 들어가는 크기예요.",
+      "price": "8,290원",
+      "listPrice": "11,990원",
+      "checkedOn": "2026-12-22",
+      "cats": [
+        "여행준비"
+      ],
+      "url": "https://link.coupang.com/a/jFFp2ay0M8",
+      "sources": [
+        {
+          "label": "블로그 도쿄 근교 당일치기 3대 코스",
+          "url": "https://today-sujeong.tistory.com/entry/tokyo-day-trip-kamakura-hakone-kawagoe-2026"
         }
       ]
     }
