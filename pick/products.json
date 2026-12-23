@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "partner_id": "AF8220484",
   "disclosure": "이 페이지의 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
   "blog": {
@@ -749,6 +749,60 @@
         {
           "label": "쇼츠 8편",
           "url": "https://youtube.com/shorts/TUEjGSLb7bY"
+        }
+      ]
+    },
+    {
+      "no": 37,
+      "name": "라세르 스마트폰 터치 기모 스포츠 방한 장갑",
+      "desc": "일루미네이션·벚꽃 야간 촬영할 때 장갑을 끼고도 폰 터치가 되는 기모 방한 장갑. 손이 꽁꽁 없어지기 전에 챙기기 좋아요.",
+      "price": "8,900원",
+      "listPrice": "40,000원",
+      "checkedOn": "2026-12-23",
+      "cats": [
+        "여행준비"
+      ],
+      "url": "https://link.coupang.com/a/jHkDTMAIjB",
+      "sources": [
+        {
+          "label": "블로그 도쿄 벚꽃·일루미네이션 명소",
+          "url": "https://today-sujeong.tistory.com/entry/tokyo-cherry-blossom-illumination-spots-2026"
+        }
+      ]
+    },
+    {
+      "no": 38,
+      "name": "라세르 겨울 방한 기모 바라클라바",
+      "desc": "목까지 덮어 주는 기모 방한마스크. 겨울 밤 도쿄 야외에서 오래 서 있어야 하는 일루미네이션 산책에 좋아요.",
+      "price": "9,800원",
+      "listPrice": "65,000원",
+      "checkedOn": "2026-12-23",
+      "cats": [
+        "여행준비"
+      ],
+      "url": "https://link.coupang.com/a/jHkFnIMjhA",
+      "sources": [
+        {
+          "label": "블로그 도쿄 벚꽃·일루미네이션 명소",
+          "url": "https://today-sujeong.tistory.com/entry/tokyo-cherry-blossom-illumination-spots-2026"
+        }
+      ]
+    },
+    {
+      "no": 39,
+      "name": "1+1 히트포뮬러 초극세 기모 발열 내복 세트 (정품)",
+      "desc": "얇게 받쳐 입기 좋은 기모 내복 1+1. 영하로 떨어지는 겨울 도쿄 밤 야경·벚꽃 새벽 산책 때 속에 입기 좋아요.",
+      "price": "25,970원",
+      "listPrice": "78,000원",
+      "checkedOn": "2026-12-23",
+      "cats": [
+        "여행준비"
+      ],
+      "url": "https://link.coupang.com/a/jHkG9S5Vqm",
+      "sources": [
+        {
+          "label": "블로그 도쿄 벚꽃·일루미네이션 명소",
+          "url": "https://today-sujeong.tistory.com/entry/tokyo-cherry-blossom-illumination-spots-2026"
         }
       ]
     }
