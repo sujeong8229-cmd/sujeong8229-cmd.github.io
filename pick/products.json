@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "partner_id": "AF8220484",
   "disclosure": "이 페이지의 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
   "blog": {
@@ -815,6 +815,60 @@
         {
           "label": "쇼츠 9편",
           "url": "https://youtube.com/shorts/X61LTRMMsQI"
+        }
+      ]
+    },
+    {
+      "no": 40,
+      "name": "유랑캐리어 여행용 캐리어 28·24·20인치 (PC 히노모토 바퀴)",
+      "desc": "공항에서 난바·교토로 짐을 끌고 다니는 오사카·교토 3박 4일 이동에 맞는 캐리어. PC 소재에 히노모토 바퀴, 기내용 20인치부터 대형 28인치까지 골라 담을 수 있어요.",
+      "price": "139,980원",
+      "listPrice": "189,000원",
+      "checkedOn": "2026-12-24",
+      "cats": [
+        "여행준비"
+      ],
+      "url": "https://link.coupang.com/a/jIZisHrTgq",
+      "sources": [
+        {
+          "label": "블로그 오사카·교토 교통패스 총정리",
+          "url": "https://today-sujeong.tistory.com/entry/osaka-kyoto-3n4d-transport-pass-guide-2026"
+        }
+      ]
+    },
+    {
+      "no": 41,
+      "name": "미니유 프리미엄 여행용 압축파우치 6종세트",
+      "desc": "옷을 눌러 담는 압축 파우치 6종 세트. 며칠을 움직이는 오사카·교토 3박 4일 여행에서 캐리어 부피를 줄이는 데 좋아요.",
+      "price": "23,800원",
+      "listPrice": "99,900원",
+      "checkedOn": "2026-12-24",
+      "cats": [
+        "여행준비"
+      ],
+      "url": "https://link.coupang.com/a/jIZjWih5au",
+      "sources": [
+        {
+          "label": "블로그 오사카·교토 교통패스 총정리",
+          "url": "https://today-sujeong.tistory.com/entry/osaka-kyoto-3n4d-transport-pass-guide-2026"
+        }
+      ]
+    },
+    {
+      "no": 42,
+      "name": "트립온 대용량 접이식 여행가방 보스턴백",
+      "desc": "쇼핑으로 짐이 늘었을 때 꺼내 쓰는 대용량 접이식 보스턴백. 안 쓸 때는 납작하게 접혀 캐리어 속에 쏙 들어가요.",
+      "price": "9,800원",
+      "listPrice": "69,000원",
+      "checkedOn": "2026-12-24",
+      "cats": [
+        "여행준비"
+      ],
+      "url": "https://link.coupang.com/a/jIZljE0Evs",
+      "sources": [
+        {
+          "label": "블로그 오사카·교토 교통패스 총정리",
+          "url": "https://today-sujeong.tistory.com/entry/osaka-kyoto-3n4d-transport-pass-guide-2026"
         }
       ]
     }
