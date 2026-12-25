@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "partner_id": "AF8220484",
   "disclosure": "이 페이지의 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
   "blog": {
@@ -881,6 +881,60 @@
         {
           "label": "쇼츠 10편",
           "url": "https://youtube.com/shorts/SljRl1BDYGA"
+        }
+      ]
+    },
+    {
+      "no": 43,
+      "name": "르무통 이지 발 편한 메리노울 로퍼 운동화",
+      "desc": "USJ에서 하루 종일 서 있고 걷는 날을 위해 신는 메리노울 로퍼형 운동화. 가볍고 발이 편한 게 장점이에요.",
+      "price": "116,900원",
+      "listPrice": "149,000원",
+      "checkedOn": "2026-12-25",
+      "cats": [
+        "여행준비"
+      ],
+      "url": "https://link.coupang.com/a/jKEmP4rKJE",
+      "sources": [
+        {
+          "label": "블로그 오사카 USJ·도톤보리·우메다 놀거리",
+          "url": "https://today-sujeong.tistory.com/entry/osaka-usj-dotonbori-umeda-attractions-guide-2026"
+        }
+      ]
+    },
+    {
+      "no": 44,
+      "name": "이노벨런스 기능성 아치 쿠션 깔창",
+      "desc": "발아치를 받쳐 주는 쿠션 깔창. 하루 만 보 넘게 걷는 도톤보리·우메다 일정에서 발 피로를 덜어 줘요.",
+      "price": "9,800원",
+      "listPrice": "60,000원",
+      "checkedOn": "2026-12-25",
+      "cats": [
+        "여행준비"
+      ],
+      "url": "https://link.coupang.com/a/jKEpfQ2fGC",
+      "sources": [
+        {
+          "label": "블로그 오사카 USJ·도톤보리·우메다 놀거리",
+          "url": "https://today-sujeong.tistory.com/entry/osaka-usj-dotonbori-umeda-attractions-guide-2026"
+        }
+      ]
+    },
+    {
+      "no": 45,
+      "name": "스위스톤 대용량 노트북 백팩 확장형 ST4D18",
+      "desc": "수납이 넉넉한 확장형 백팩. USJ 갔다가 돈키호테 쇼핑까지 안고 돌아오는 날 짐이 늘어도 버텨 줘요.",
+      "price": "29,800원",
+      "listPrice": "98,000원",
+      "checkedOn": "2026-12-25",
+      "cats": [
+        "여행준비"
+      ],
+      "url": "https://link.coupang.com/a/jKEn4aB90m",
+      "sources": [
+        {
+          "label": "블로그 오사카 USJ·도톤보리·우메다 놀거리",
+          "url": "https://today-sujeong.tistory.com/entry/osaka-usj-dotonbori-umeda-attractions-guide-2026"
         }
       ]
     }
