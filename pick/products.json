@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "partner_id": "AF8220484",
   "disclosure": "이 페이지의 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
   "blog": {
@@ -947,6 +947,60 @@
         {
           "label": "쇼츠 11편",
           "url": "https://youtube.com/shorts/gv7m6UrFpu0"
+        }
+      ]
+    },
+    {
+      "no": 46,
+      "name": "국내산 양배추 1/2통, 500g, 1개",
+      "desc": "오코노미야키 반죽에 듬뿍 넣는 국내산 양배추 500g. 오사카에서 먹은 철판 맛을 집에서 따라 해 볼 때 쓰는 재료예요.",
+      "price": "1,900원",
+      "listPrice": "",
+      "checkedOn": "2026-12-26",
+      "cats": [
+        "일본먹거리"
+      ],
+      "url": "https://link.coupang.com/a/jMjp40uy0O",
+      "sources": [
+        {
+          "label": "블로그 오사카 현지인 맛집 BEST 15",
+          "url": "https://today-sujeong.tistory.com/entry/osaka-local-restaurants-takoyaki-yakiniku-best-15-2026"
+        }
+      ]
+    },
+    {
+      "no": 47,
+      "name": "무항생제 신선 특란 1.8kg, 30구, 1개",
+      "desc": "타코야키 반죽과 오코노미야키에 쓰는 계란 30구. 오사카 맛집 다녀와서 집에서 한 번 만들어 볼 때 넉넉해요.",
+      "price": "7,090원",
+      "listPrice": "7,990원",
+      "checkedOn": "2026-12-26",
+      "cats": [
+        "일본먹거리"
+      ],
+      "url": "https://link.coupang.com/a/jMjrm8hz5g",
+      "sources": [
+        {
+          "label": "블로그 오사카 현지인 맛집 BEST 15",
+          "url": "https://today-sujeong.tistory.com/entry/osaka-local-restaurants-takoyaki-yakiniku-best-15-2026"
+        }
+      ]
+    },
+    {
+      "no": 48,
+      "name": "국내산 깐쪽파, 200g, 1개",
+      "desc": "타코야키 위에 솔솔 뿌리는 쪽파 200g. 파·가쓰오부시 토핑을 집에서 그대로 흉내 내기 좋아요.",
+      "price": "3,570원",
+      "listPrice": "",
+      "checkedOn": "2026-12-26",
+      "cats": [
+        "일본먹거리"
+      ],
+      "url": "https://link.coupang.com/a/jMjsJQpvO0",
+      "sources": [
+        {
+          "label": "블로그 오사카 현지인 맛집 BEST 15",
+          "url": "https://today-sujeong.tistory.com/entry/osaka-local-restaurants-takoyaki-yakiniku-best-15-2026"
         }
       ]
     }
