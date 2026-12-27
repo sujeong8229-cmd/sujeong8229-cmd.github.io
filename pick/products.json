@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "partner_id": "AF8220484",
   "disclosure": "이 페이지의 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
   "blog": {
@@ -1013,6 +1013,60 @@
         {
           "label": "쇼츠 12편",
           "url": "https://youtube.com/shorts/rs_DuBh5CTE"
+        }
+      ]
+    },
+    {
+      "no": 49,
+      "name": "이토엔 오이오차 프리미엄 티백 우지 말차입 녹차 1.8g×50포×5박스",
+      "desc": "우지 말차 향이 들어간 오이오차 티백 50포 5박스. 교토에서 마신 말차 한 잔이 생각날 때 집에서 간편하게 마시기 좋아요.",
+      "price": "53,900원",
+      "listPrice": "",
+      "checkedOn": "2026-12-27",
+      "cats": [
+        "일본먹거리"
+      ],
+      "url": "https://link.coupang.com/a/jNX88nDTMW",
+      "sources": [
+        {
+          "label": "블로그 교토 감성 당일치기 코스",
+          "url": "https://today-sujeong.tistory.com/entry/kyoto-day-trip-arashiyama-kiyomizu-fushimi-inari-2026"
+        }
+      ]
+    },
+    {
+      "no": 50,
+      "name": "이토엔 오이오차 사라사라 말차함유 녹차 8g×100개입",
+      "desc": "말차가 든 사라사라 녹차 100개입. 말차 디저트를 다녀온 뒤 집에서 차 한 잔으로 마무리하기 좋은 티백이에요.",
+      "price": "26,000원",
+      "listPrice": "",
+      "checkedOn": "2026-12-27",
+      "cats": [
+        "일본먹거리"
+      ],
+      "url": "https://link.coupang.com/a/jNYeel6OyW",
+      "sources": [
+        {
+          "label": "블로그 교토 감성 당일치기 코스",
+          "url": "https://today-sujeong.tistory.com/entry/kyoto-day-trip-arashiyama-kiyomizu-fushimi-inari-2026"
+        }
+      ]
+    },
+    {
+      "no": 51,
+      "name": "스탠리 카페 투고 트래블 머그 텀블러 354ml 스프링 그린",
+      "desc": "카페에서 마신 말차를 집에서도 그대로 담아 마실 수 있는 354ml 스탠리 캠프 머그. 여행 가방에도 쏙 들어가는 사이즈예요.",
+      "price": "31,500원",
+      "listPrice": "",
+      "checkedOn": "2026-12-27",
+      "cats": [
+        "여행준비"
+      ],
+      "url": "https://link.coupang.com/a/jNYfTmkP7c",
+      "sources": [
+        {
+          "label": "블로그 교토 감성 당일치기 코스",
+          "url": "https://today-sujeong.tistory.com/entry/kyoto-day-trip-arashiyama-kiyomizu-fushimi-inari-2026"
         }
       ]
     }
