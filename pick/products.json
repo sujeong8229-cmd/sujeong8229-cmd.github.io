@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "partner_id": "AF8220484",
   "disclosure": "이 페이지의 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
   "blog": {
@@ -1145,6 +1145,60 @@
         {
           "label": "쇼츠 14편",
           "url": "https://youtube.com/shorts/U82waAEWobs"
+        }
+      ]
+    },
+    {
+      "no": 55,
+      "name": "이지유 2세대 도시형 원터치 경량 아이젠 10핀 (아이젠 블랙)",
+      "desc": "삿포로 눈길은 미끄러워서 신발에 하나 끼워 두면 마음이 놓여요. 원터치 경량 10핀 아이젠이라 가방에 쏙 넣어 다니기 좋아요.",
+      "price": "8,800원",
+      "listPrice": "",
+      "checkedOn": "2026-12-29",
+      "cats": [
+        "여행준비"
+      ],
+      "url": "https://link.coupang.com/a/jRhGyLfwiq",
+      "sources": [
+        {
+          "label": "블로그 삿포로 3박 4일 이동 동선",
+          "url": "https://today-sujeong.tistory.com/entry/sapporo-3n4d-winter-spring-transport-pass-guide-2026"
+        }
+      ]
+    },
+    {
+      "no": 56,
+      "name": "이지하임 6켤레 남녀공용 두꺼운 기모 방한 겨울 양말 세트",
+      "desc": "눈길을 걷다 보면 발끝부터 시려요. 두꺼운 기모 방한 양말 6켤레 세트라 여행 내내 매일 갈아 신기 좋아요.",
+      "price": "8,100원",
+      "listPrice": "",
+      "checkedOn": "2026-12-29",
+      "cats": [
+        "여행준비"
+      ],
+      "url": "https://link.coupang.com/a/jRhIfCHVL2",
+      "sources": [
+        {
+          "label": "블로그 삿포로 3박 4일 이동 동선",
+          "url": "https://today-sujeong.tistory.com/entry/sapporo-3n4d-winter-spring-transport-pass-guide-2026"
+        }
+      ]
+    },
+    {
+      "no": 57,
+      "name": "K2 Safety 듀얼 방한 귀마개 (블랙그레이 1개)",
+      "desc": "삿포로 겨울 바람에 귀가 시려요. 귀까지 감싸 주는 듀얼 방한 귀마개라 겨울 산책에 유용해요.",
+      "price": "7,120원",
+      "listPrice": "",
+      "checkedOn": "2026-12-29",
+      "cats": [
+        "여행준비"
+      ],
+      "url": "https://link.coupang.com/a/jRhJrc9K6m",
+      "sources": [
+        {
+          "label": "블로그 삿포로 3박 4일 이동 동선",
+          "url": "https://today-sujeong.tistory.com/entry/sapporo-3n4d-winter-spring-transport-pass-guide-2026"
         }
       ]
     }
