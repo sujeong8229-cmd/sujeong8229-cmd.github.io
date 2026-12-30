@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "partner_id": "AF8220484",
   "disclosure": "이 페이지의 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
   "blog": {
@@ -1211,6 +1211,60 @@
         {
           "label": "쇼츠 15편",
           "url": "https://youtube.com/shorts/j7UZ9FyS3N0"
+        }
+      ]
+    },
+    {
+      "no": 58,
+      "name": "FOCUS 겨울 필수품 핫해요 발열깔창핫팩 여성용 230mm KC인증완료 (30세트)",
+      "desc": "삿포로 눈축제·야경 보러 밤에 오래 서 있다 보면 발끝부터 시려요. 신발에 깔아 두는 발열깔창핫팩 30세트라 여행 내내 넉넉하게 써요.",
+      "price": "13,900원",
+      "listPrice": "15,500원",
+      "checkedOn": "2026-12-30",
+      "cats": [
+        "여행준비"
+      ],
+      "url": "https://link.coupang.com/a/jSXAeh7Kr6",
+      "sources": [
+        {
+          "label": "블로그 삿포로 눈축제·야경·맥주박물관",
+          "url": "https://today-sujeong.tistory.com/entry/sapporo-snow-festival-illumination-night-view-beer-museum-2026"
+        }
+      ]
+    },
+    {
+      "no": 59,
+      "name": "모던프로 3M 겨울 비니 방한 기모 안감 (2개, 차콜)",
+      "desc": "밤에 모이와산 야경 보러 올라가면 바람이 매서워요. 기모 안감 3M 방한 비니 2개 세트라 교대로 쓰기 좋아요.",
+      "price": "21,010원",
+      "listPrice": "",
+      "checkedOn": "2026-12-30",
+      "cats": [
+        "여행준비"
+      ],
+      "url": "https://link.coupang.com/a/jSXCaxv7OC",
+      "sources": [
+        {
+          "label": "블로그 삿포로 눈축제·야경·맥주박물관",
+          "url": "https://today-sujeong.tistory.com/entry/sapporo-snow-festival-illumination-night-view-beer-museum-2026"
+        }
+      ]
+    },
+    {
+      "no": 60,
+      "name": "곰곰 쇠고기 육포 (25g, 12개)",
+      "desc": "맥주박물관에서 마신 맥주를 집에서 한 잔 더 생각한다면 곁들이기 좋은 쇠고기 육포예요. 25g 12개입이라 나눠 먹기 편해요.",
+      "price": "24,830원",
+      "listPrice": "",
+      "checkedOn": "2026-12-30",
+      "cats": [
+        "여행준비"
+      ],
+      "url": "https://link.coupang.com/a/jSXKYaClVs",
+      "sources": [
+        {
+          "label": "블로그 삿포로 눈축제·야경·맥주박물관",
+          "url": "https://today-sujeong.tistory.com/entry/sapporo-snow-festival-illumination-night-view-beer-museum-2026"
         }
       ]
     }
