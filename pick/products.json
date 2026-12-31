@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "partner_id": "AF8220484",
   "disclosure": "이 페이지의 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
   "blog": {
@@ -1277,6 +1277,60 @@
         {
           "label": "쇼츠 16편",
           "url": "https://youtube.com/shorts/7lct06D8Lbs"
+        }
+      ]
+    },
+    {
+      "no": 61,
+      "name": "초램클래식 양어깨살 큐브 (냉동) 500g × 1팩",
+      "desc": "삿포로 징기스칸집 양고기 냄새가 생각날 때 집에서 구워 먹기 좋은 냉동 양어깨살 큐브 500g이에요. 숙주 깔고 팬에 바로 구우면 돼요.",
+      "price": "14,115원",
+      "listPrice": "16,650원",
+      "checkedOn": "2026-12-31",
+      "cats": [
+        "일본먹거리"
+      ],
+      "url": "https://link.coupang.com/a/jUBX5s3eGO",
+      "sources": [
+        {
+          "label": "블로그 삿포로 필수 먹거리 맛집 BEST 12",
+          "url": "https://today-sujeong.tistory.com/entry/sapporo-must-eat-restaurants-best-12-2026"
+        }
+      ]
+    },
+    {
+      "no": 62,
+      "name": "시즈닝톡 양꼬치 시즈닝 쯔란 90g",
+      "desc": "양고기 구이에 뿌려 먹는 쯔란 시즈닝 90g. 삿포로 징기스칸집에서 먹던 그 향을 집에서 한 번 흉내 내기 좋아요.",
+      "price": "7,500원",
+      "listPrice": "",
+      "checkedOn": "2026-12-31",
+      "cats": [
+        "일본먹거리"
+      ],
+      "url": "https://link.coupang.com/a/jUBZMc74MK",
+      "sources": [
+        {
+          "label": "블로그 삿포로 필수 먹거리 맛집 BEST 12",
+          "url": "https://today-sujeong.tistory.com/entry/sapporo-must-eat-restaurants-best-12-2026"
+        }
+      ]
+    },
+    {
+      "no": 63,
+      "name": "에스앤비 골든카레 매운맛 220g, 3개",
+      "desc": "삿포로 스프카레가 생각날 때 집에서 카레로 간단히 끓여 먹기 좋은 골든카레 매운맛 3개입이에요.",
+      "price": "8,910원",
+      "listPrice": "",
+      "checkedOn": "2026-12-31",
+      "cats": [
+        "일본먹거리"
+      ],
+      "url": "https://link.coupang.com/a/jUB6KaVghU",
+      "sources": [
+        {
+          "label": "블로그 삿포로 필수 먹거리 맛집 BEST 12",
+          "url": "https://today-sujeong.tistory.com/entry/sapporo-must-eat-restaurants-best-12-2026"
         }
       ]
     }
