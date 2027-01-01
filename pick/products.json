@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "partner_id": "AF8220484",
   "disclosure": "이 페이지의 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
   "blog": {
@@ -1343,6 +1343,60 @@
         {
           "label": "쇼츠 17편",
           "url": "https://youtube.com/shorts/cfFEEPNf5yk"
+        }
+      ]
+    },
+    {
+      "no": 64,
+      "name": "써모스 트럼펫 컵 타입 보온병 FFM-501K 500ml",
+      "desc": "비에이·후라노 영하권 야외 대기에 오래 서 있을 때 따뜻한 물 한 모금 담아 다니기 좋은 스테인리스 컵 타입 보온병이에요.",
+      "price": "29,900원",
+      "listPrice": "",
+      "checkedOn": "2027-01-01",
+      "cats": [
+        "여행준비"
+      ],
+      "url": "https://link.coupang.com/a/jWfJknTMXI",
+      "sources": [
+        {
+          "label": "블로그 오타루·비에이·후라노 겨울 당일치기",
+          "url": "https://today-sujeong.tistory.com/entry/otaru-biei-furano-winter-day-trip-2026"
+        }
+      ]
+    },
+    {
+      "no": 65,
+      "name": "하루온 붙이는 핫팩 50g 10개입",
+      "desc": "오타루 운하·닝글테라스처럼 하루 종일 걷는 겨울 당일치기에 옷 안쪽에 붙여 두기 좋은 붙이는 핫팩 10개입이에요.",
+      "price": "4,890원",
+      "listPrice": "",
+      "checkedOn": "2027-01-01",
+      "cats": [
+        "여행준비"
+      ],
+      "url": "https://link.coupang.com/a/jWfHkoq3UG",
+      "sources": [
+        {
+          "label": "블로그 오타루·비에이·후라노 겨울 당일치기",
+          "url": "https://today-sujeong.tistory.com/entry/otaru-biei-furano-winter-day-trip-2026"
+        }
+      ]
+    },
+    {
+      "no": 66,
+      "name": "로보타임 DIY 우드 매직피아노 오르골 AMK81 223피스",
+      "desc": "오르골당에서 반한 오르골을 집에서 직접 조립해 보는 우드 DIY 키트예요. 223피스짜리 매직피아노 오르골이에요.",
+      "price": "36,700원",
+      "listPrice": "",
+      "checkedOn": "2027-01-01",
+      "cats": [
+        "여행준비"
+      ],
+      "url": "https://link.coupang.com/a/jWfC7qTpeu",
+      "sources": [
+        {
+          "label": "블로그 오타루·비에이·후라노 겨울 당일치기",
+          "url": "https://today-sujeong.tistory.com/entry/otaru-biei-furano-winter-day-trip-2026"
         }
       ]
     }
